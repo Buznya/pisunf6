@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Light Theme -->
+    <color name="light_button_background">#FFFFFF</color>
+    <color name="light_button_text">#000000</color>
+    <color name="light_button_operator_background">#B3E5FC</color>
+    <color name="light_button_operator_text">#000000</color>
+
+    <!-- Dark Theme -->
+    <color name="dark_button_background">#424242</color>
+    <color name="dark_button_text">#FFFFFF</color>
+    <color name="dark_button_operator_background">#01579B</color>
+    <color name="dark_button_operator_text">#FFFFFF</color>
+
+    <!-- Deprecated Gradient Colors -->
+    <color name="light_gradient_top">#E0F7FA</color>
+    <color name="light_gradient_middle">#B2EBF2</color>
+    <color name="light_gradient_bottom">#80DEEA</color>
+</resources>

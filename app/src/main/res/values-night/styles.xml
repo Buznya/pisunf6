@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="CalculatorButtonStyle" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="backgroundTint">@color/dark_button_background</item>
+    </style>
+
+    <style name="OperatorButtonStyle" parent="CalculatorButtonStyle">
+        <item name="backgroundTint">@color/dark_button_operator_background</item>
+    </style>
+
+</resources>
